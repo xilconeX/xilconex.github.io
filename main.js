@@ -2,7 +2,7 @@ const output = document.getElementById("output")
   , command = document.getElementById("command")
   , terminal = document.getElementById("terminal")
   , prompt = document.getElementById("prompt")
-  , terminalAccessName = "User@Omniverse-FYB91238746 >";
+  , terminalAccessName = "User@Omniverse-1 >";
 prompt.textContent = `${terminalAccessName} `;
 let history = []
   , historyIndex = -1
@@ -89,7 +89,7 @@ const startTime = Date.now()
         }
     },
     super() {
-        print("Access denied.", "red")
+        print("Access granted.", "green")
     },
     uptime() {
         const e = Date.now() - startTime
